@@ -142,7 +142,7 @@ def _download_ticker(ticker: str, start: str, end: str) -> pd.DataFrame | None:
 def compute_event_reactions(
     events_df: pd.DataFrame,
     market_data: dict[str, pd.DataFrame],
-    windows: list[int] = [0, 5],
+    windows: list[int] = [0, 1, 2, 5],
 ) -> pd.DataFrame:
     """
     Compute cross-asset reactions around each macro event.
